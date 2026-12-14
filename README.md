@@ -2,9 +2,7 @@
 
 **Desenvolvedor Backend em formação | Java + Spring Boot**
 
-Sou de Franca, SP, e estou no 5º ciclo de Análise e Desenvolvimento de Sistemas na FATEC Franca. Sou formado em Gestão de Serviços Jurídicos e Notariais, o que me deu uma base sólida em leis e processos e despertou meu interesse por conformidade e segurança.
-
-Foco em backend e estou evoluindo aos poucos para fullstack. Cibersegurança é meu interesse secundário.
+Sou de Franca, SP, e estou no 5º ciclo de Análise e Desenvolvimento de Sistemas na FATEC Franca. 
 
 ## Tecnologias
 
